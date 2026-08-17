@@ -1,0 +1,92 @@
+body
+ {
+font-family: 'Quicksand',sans-serif;
+/* deep twilight gradient from purple to dark green-blue */
+background: linear-gradient(135deg, #1a0b2e, #0b252e);
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
+}
+
+.container 
+{
+    text-align: center;
+    background: rgba(255, 255, 255, 0.03); /* frosted glass panel effect */
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 0 30px rgba(186, 85, 211, 0.2); /* soft purple external aura */
+    border: 1px rgba(255, 255, 255, 0.1);
+}
+
+h1 {
+    font-family: 'Cinzel Decorative', serif;
+    color: #ffd700;
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.6); /* golden text glow */
+} 
+
+.status {
+    font-size: 1.25rem;
+    margin-bottom: 25px;
+    color: #e0b0ff; /* soft lavender color */
+    text-shadow: 0 0 8px rgba(224, 176, 255, 0.5); /* soft lavender text glow */
+}
+
+/* splitting the board container into a clean 3x3 Layout block */
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px); /* 3 columns, 100 pixels wide each */
+    grid-template-rows: repeat(3, 100px); /* 3 rows, 100 pixels high each*/
+    gap: 12px; /* spacing gaps between squares */
+    margin-bottom: 25px;
+}
+
+.cell {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(186, 85, 211, 0.4); /* faint glowing purple line */
+    border-radius: 12px;
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 2.8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.3 ease; /* make hover transitions feel incridibly smooth */
+}
+
+.cell:hover  {
+    background: rgba(186, 85, 211, 0.2);
+    box-shadow: 0 0 15px rgba(186, 85, 211, 0.6);
+}
+
+.cell[data-player="X"] {
+    color:  #ffe600;
+    text-shadow: 0 0 15px #ffe600, 0 0 25px #ffaa00;
+}
+
+.cell[data-palyer="O"] {
+    color: #00ffff;
+    text-shadow: 0 0 15px #00ffff, 0 0 25px #0088ff;
+}
+
+.reset-btn {
+    padding: 12px 28px;
+    font-size: 1rem;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: bold;
+    background: linear-gradient((45deg, #ba55d3, #4b0082);
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(186, 85, 211, 0.2);
+    transition: all 0.3s ease;
+}
+
+.reset-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(224, 176, 255, 0.8);
+}
